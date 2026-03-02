@@ -14,7 +14,7 @@ public class Minimum_Meeting_Room {
         Arrays.sort(start);
         Arrays.sort(end);
         int room=0;
-        int maxroom=0;
+        int roomsrequired=0;
         int i=0;
         int j=0;
         while(i<n && j<n)
@@ -28,9 +28,9 @@ public class Minimum_Meeting_Room {
                 room--;
                 j++;
             }
-            maxroom=Math.max(maxroom,room);
+            roomsrequired=Math.max(roomsrequired,room);
         }
-System.out.println(room);
+System.out.println(roomsrequired);
 
     }
 }
